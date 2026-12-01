@@ -1,2 +1,1 @@
-
-https://github.com/parkjunehyuk/webp/blob/main/1125/index.html
+https://github.com/parkjunehyuk/webp/tree/main/1125/safesignal
